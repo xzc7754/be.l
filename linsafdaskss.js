@@ -17,7 +17,7 @@
   // (Ojo: fraccionar solo evita que un buscador de texto lea la URL completa;
   //  no es seguridad. Quien abra este archivo o mire la red la verá igual.)
   var LINKS = {
-    exclusivo: ['https://', 'openinap', 'p.link/6amke'],
+    exclusivo: ['https://', 'openinap', 'p.link/j9vjl'],
     instagram: 'https://www.instagram.com/bel.psico_/',
  
   };
