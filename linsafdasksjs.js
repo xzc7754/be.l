@@ -1,21 +1,11 @@
 /*!
- * links.js v3: se aloja en GitHub (jsDelivr) y lo carga el tema de Blogger.
- * Aquí editas: tus enlaces, tus botones y la foto de la tarjeta.
- * Las fotos se suben a Blogger; este archivo las pide ya al tamaño necesario.
- *  - Los botones muestran /go/nombre al pasar el cursor (no la URL real).
- *  - Dentro de Instagram/TikTok/Facebook... obliga a abrir en el navegador externo.
- *  - Cada botón también abre su destino fuera del navegador interno.
  */
 (function () {
   'use strict';
 
   // ======================= 1) CONFIGURACIÓN =======================
 
-  // nombre-en-la-url : destino real     (tublog.com/go/instagram -> Instagram)
-  // El destino puede ser un texto normal o una LISTA de fragmentos que se une al
-  // hacer clic. Ejemplo: ['https://', 'tu-sitio', '.com', '/tu-ruta']
-  // (Ojo: fraccionar solo evita que un buscador de texto lea la URL completa;
-  //  no es seguridad. Quien abra este archivo o mire la red la verá igual.)
+
   var LINKS = {
     exclusivo: ['https://', 'openinap', 'p.link/j9vjl'],
     instagram: 'https://www.instagram.com/bel.psico_/',
