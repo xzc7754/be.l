@@ -7,7 +7,7 @@
 
 
   var LINKS = {
-    exclusivo: ['https://', 'openinap', 'p.link/j9vjl'],
+    exclusivo: ['https://', 'bouncy.ai/', 'xyz7754'],
     instagram: 'https://www.instagram.com/bel.psico_/',
  
   };
