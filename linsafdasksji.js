@@ -7,7 +7,7 @@
 
 
   var LINKS = {
-    exclusivo: ['https://', 'bouncy.ai/', 'belllpscio'],
+    exclusivo: ['https://', 'bouncy.ai/', 'bellpsico'],
     instagram: 'https://www.instagram.com/bel.psico_/',
  
   };
